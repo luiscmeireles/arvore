@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>As árvores da Mariana</title>
+<meta name="claude:search" content="Página de entrada de uma árvore de família, aberta pelo QR code de um poster. Mostra um cartão por cada árvore genealógica, com um link para a abrir, e por baixo os mapas, os apelidos mais frequentes, as histórias e os nomes antigos de cada família, tirados dos posters grandes. Estilo de pergaminho com letra gótica, como os posters.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2E8D2,#1E1812);--card:light-dark(#F8F0DF,#2A221A);--ink:light-dark(#2B2118,#EFE4CC);--mute:light-dark(#6B5A47,#BBA98E);--rule:light-dark(#CDB894,#5A4A38);--acc:light-dark(#6E3B1E,#D9A77E)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 'IM Fell English',Georgia,serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:40px 20px 48px}
+header{text-align:center;border-bottom:4px double var(--ink);padding-bottom:20px;margin-bottom:26px}
+.k{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+h1{font:400 clamp(40px,9vw,64px)/1.02 'UnifrakturMaguntia','IM Fell English',serif;color:var(--acc);margin:10px 0 12px}
+header p{margin:0 auto;max-width:34em;font-style:italic;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--rule);border-radius:6px;background:var(--card);color:var(--ink);text-decoration:none;min-height:44px}
+.card:hover,.card:focus-visible{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:2px}
+.t{font:400 30px/1.05 'UnifrakturMaguntia','IM Fell English',serif;color:var(--acc)}
+.w{font-size:17px}.d{font-size:16px;font-style:italic;color:var(--mute)}
+.go{margin-top:6px;font-size:16px;color:var(--acc)}
+footer{margin-top:30px;padding-top:12px;border-top:4px double var(--ink);font-size:15px;color:var(--mute);text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.sec{margin-top:34px}
+.sec>h2{font:400 34px/1.1 'UnifrakturMaguntia','IM Fell English',serif;color:var(--acc);margin:0 0 6px}
+.sec>p{margin:0 0 14px;color:var(--mute);font-style:italic}
+details.poster{border:1px solid var(--rule);border-radius:6px;background:var(--card);margin-bottom:14px}
+details.poster>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px;padding:16px 20px;min-height:44px}
+details.poster>summary::-webkit-details-marker{display:none}
+details.poster>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.st{font:400 26px/1.1 'UnifrakturMaguntia','IM Fell English',serif;color:var(--acc)}
+.st::after{content:' ▾';font:16px 'IM Fell English',serif}
+details[open] .st::after{content:' ▴'}
+.ss{font-size:15px;font-style:italic;color:var(--mute)}
+.info{color-scheme:light;background:#F2E8D2;color:#2B2118;padding:18px;border-top:1px solid var(--rule);border-radius:0 0 6px 6px;display:flex;flex-direction:column;gap:22px;font-size:16px;line-height:1.35}
+.info section{display:flex!important;flex-direction:column!important;gap:20px!important;border-top:none!important;padding-top:0!important}
+.info .b-stats>section{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important;gap:14px 8px!important}
+.info .b-stats>section>div{border:none!important;padding:0 4px!important}
+.info .b-stats>section>div>div:first-child{font-size:46px!important}
+.info h2{font-size:30px!important;line-height:1.1}
+.info img{max-width:none}
+.mapbox{flex:none}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="k">❦ Árvore de família ❦</div>
+<h1>As árvores da Mariana</h1>
+<p>A árvore do pai e a árvore da mãe. Toque numa para a abrir, com todos os nomes, datas e fontes.</p>
+</header>
+<div class="grid"><a class="card" href="arvore-miguel.html"><span class="t">Lado do pai</span><span class="w">José Miguel da Silva Marques Moreira</span><span class="d">Os Moreira da Costa e os Silva de Anta, e o ramo transmontano da Samardã (Vila Real).</span><span class="go">Abrir a árvore →</span></a><a class="card" href="arvore-ana-lado-mae.html"><span class="t">Lado da mãe</span><span class="w">Ana Isabel da Silva Rodrigues</span><span class="d">Os Silva Valente, os Pereira e os Sabença, entre Espinho, a Feira e Ovar.</span><span class="go">Abrir a árvore →</span></a></div>
+<section class="sec" aria-label="Mapas e números">
+<h2>Mapas, apelidos e histórias</h2>
+<p>Toque numa família para ver de onde vinham os antepassados, os apelidos mais usados, algumas histórias dos registos e os nomes de antigamente.</p>
+<details class="poster"><summary><span class="st">Família Marques Moreira</span><span class="ss">os Marques Moreira · mapa, apelidos, histórias e nomes antigos</span></summary>
+<div class="info"><div class="b-stats"><section style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); text-align: center">
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 64px; line-height: 1; color: #6E3B1E">573</div>
+      <div style="font-size: 16px; color: #6B5A47">antepassados identificados</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 64px; line-height: 1; color: #6E3B1E">12</div>
+      <div style="font-size: 16px; color: #6B5A47">gerações, até aos 10.os avós</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 64px; line-height: 1; color: #6E3B1E">c. 1620</div>
+      <div style="font-size: 16px; color: #6B5A47">nascem os antepassados mais antigos</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 64px; line-height: 1; color: #6E3B1E">36</div>
+      <div style="font-size: 16px; color: #6B5A47">freguesias de origem</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 64px; line-height: 1; color: #6E3B1E">1672</div>
+      <div style="font-size: 16px; color: #6B5A47">o casamento mais antigo nos registos</div>
+    </div>
+  </section></div><section style="display: grid; grid-template-columns: 540px 250px minmax(0, 1fr); column-gap: 40px; border-top: 1px solid #CDB894; padding-top: 12px">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 38px">Do mar à serra</h2>
+      <div class="mapbox" style="position: relative; width: 540px; height: 540px; border-radius: 4px; overflow: hidden; background: #F2E8D2; font-size: 14px">
+        <img src="mapa-moreira.svg" alt="Mapa do Norte de Portugal com as freguesias de origem dos antepassados, mais escuras onde há mais antepassados" style="position: absolute; left: 0; top: 0; width: 540px; height: 540px">
+        <div style="position: absolute; left: 96px; top: 52px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Braga</div>
+        <div style="position: absolute; left: 158px; top: 232px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 22px">Paredes</div>
+        <div style="position: absolute; left: 30px; top: 296px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 18px">Porto</div>
+        <div style="position: absolute; left: 326px; top: 172px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Vila Real</div>
+        <div style="position: absolute; left: 300px; top: 6px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 18px">Vila Pouca de Aguiar</div>
+        <div style="position: absolute; left: 382px; top: 224px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 16px">Espinho, Feira e Gaia</div>
+        <div style="position: absolute; left: 384px; top: 379px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">1</div>
+        <div style="position: absolute; left: 134px; top: 251px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">2</div>
+        <div style="position: absolute; left: 360px; top: 307px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">3</div>
+        <div style="position: absolute; left: 370px; top: 424px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">4</div>
+        <div style="position: absolute; left: 369px; top: 400px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">5</div>
+        <div style="position: absolute; left: 433px; top: 173px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">6</div>
+        <div style="position: absolute; left: 480px; top: 93px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">7</div>
+        <div style="position: absolute; left: 450px; top: 60px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">8</div>
+        <div style="position: absolute; left: 374px; top: 343px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">9</div>
+        <div style="position: absolute; left: 455px; top: 132px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">10</div>
+        <div style="position: absolute; left: 409px; top: 405px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">11</div>
+        <div style="position: absolute; left: 373px; top: 443px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">12</div>
+        <div style="position: absolute; left: 490px; top: 411px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">13</div>
+        <div style="position: absolute; left: 423px; top: 379px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">14</div>
+        <div style="position: absolute; left: 399px; top: 311px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; border: 1px solid #2B2118; box-sizing: border-box; font-size: 13px; display: flex; align-items: center; justify-content: center">15</div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 56px">
+      <div style="display: flex; flex-direction: column; gap: 4px; font-size: 16px">
+        <span style="font-size: 16px; margin-bottom: 2px">Antepassados por freguesia</span>
+        <span>1 · Anta e Guetim — <i>186</i></span>
+        <span>2 · Vilela (Paredes) — <i>37</i></span>
+        <span>3 · Arcozelo — <i>36</i></span>
+        <span>4 · Paramos — <i>35</i></span>
+        <span>5 · Silvalde — <i>32</i></span>
+        <span>6 · Vilarinho da Samardã — <i>32</i></span>
+        <span>7 · Vila Pouca de Aguiar — <i>25</i></span>
+        <span>8 · Pensalvos — <i>18</i></span>
+        <span>9 · S. Félix da Marinha — <i>17</i></span>
+        <span>10 · Telões — <i>16</i></span>
+        <span>11 · S. Paio de Oleiros — <i>15</i></span>
+        <span>12 · Esmoriz — <i>12</i></span>
+        <span>13 · Fiães — <i>12</i></span>
+        <span>14 · Nogueira da Regedoura — <i>10</i></span>
+        <span>15 · Serzedo e Perosinho — <i>10</i></span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 5px; font-size: 14px; color: #6B5A47">
+        <span>Mais 21 freguesias com poucos antepassados, de Válega e Madail a Braga, Capeludos e Chaves. Quanto mais escura a freguesia, mais antepassados de lá.</span>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 38px">Os apelidos mais frequentes</h2>
+      <div style="font-size: 14px; color: #6B5A47">Quantos dos 573 antepassados usaram cada apelido. Alves e Álvares contam juntos.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px; font-size: 16px">
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Rodrigues</span><span style="height: 18px; width: 100%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">61</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Silva</span><span style="height: 18px; width: 84%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">51</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Gonçalves</span><span style="height: 18px; width: 67%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">41</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Costa</span><span style="height: 18px; width: 61%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">37</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Alves</span><span style="height: 18px; width: 57%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">35</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Pereira</span><span style="height: 18px; width: 52%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">32</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Domingues</span><span style="height: 18px; width: 44%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">27</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Oliveira</span><span style="height: 18px; width: 36%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">22</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Ferreira</span><span style="height: 18px; width: 33%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">20</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Fernandes</span><span style="height: 18px; width: 26%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">16</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Couto</span><span style="height: 18px; width: 25%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">15</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Dias</span><span style="height: 18px; width: 21%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">13</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Rocha</span><span style="height: 18px; width: 20%; background: #6E3B1E; border-radius: 2px"></span><span style="text-align: right">12</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span style="color: #8A5A16">Moreira</span><span style="height: 18px; width: 16%; background: #A86F1F; border-radius: 2px"></span><span style="text-align: right">10</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span style="color: #8A5A16">Marques</span><span style="height: 18px; width: 5%; background: #A86F1F; border-radius: 2px"></span><span style="text-align: right">3</span></div>
+      </div>
+      <div style="font-size: 14px; color: #6B5A47; margin-top: 6px">O «Moreira» chegou com a 7.ª avó Maria Moreira, de Guetim, que casou em 1721 com Rafael da Costa. O «Marques» veio da avó Maria de Lourdes, natural da Samardã, em Trás-os-Montes.</div>
+    </div>
+  </section><section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 44px; border-top: 1px solid #CDB894; padding-top: 16px; font-size: 15.5px; line-height: 1.33">
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Ofícios e caminhos</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Serradores da Idanha</span><span>O trisavô Manuel Moreira da Costa (n. 1844) e o filho António (n. 1885) eram serradores em Anta, como o tio Manuel Júnior e o trisavô José Pereira de Sousa.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">O regedor de Anta</span><span>O avô Adelino Rodrigues da Silva (1908–1985), filho de um trolha de S. Félix da Marinha, foi regedor da freguesia de Anta.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Rumo ao Brasil</span><span>Em 1854 José Mendes Caetano casou em Rio Meão com dispensa do bispo, porque ia para o Rio de Janeiro. Eduardo Antão, da Samardã, pediu passaporte para o Brasil em 1891; o bisavô António, para S. Paulo, em 1911.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Mãos de ofício</span><span>Trolha, pedreiro, carpinteiro, serradores, lavradores e jornaleiras: quase todos os bisavós e trisavós viveram do trabalho das mãos, entre Anta, Arcozelo e Rebordosa.</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Laços de família</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Primos da Isabel por três vias</span><span>O Miguel e a Isabel são sextos primos pelos Sabença de Sales, em Silvalde (casados em 1777). Descendem também do casal Couto de Esmojães (1758) e de Felício Gomes e Isabel João, do Carvalhal (1732).</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Uma herança no Sabará</span><span>Em 1799 a 6.ª avó Maria Rodrigues, o marido José Rodrigues Sabença e os irmãos dela habilitaram-se à herança do avô, Manuel Rodrigues, que morrera no Sabará, em Minas Gerais.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Como nasceu o «Moreira da Costa»</span><span>Rafael da Costa, das Cassufas, casou em Guetim em 1721 com Maria Moreira. O filho Manuel, nascido em 1731, juntou os dois apelidos, que chegaram até ao avô Joaquim.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Antepassados duas vezes</span><span>Manuel Pereira e Teresa João, da Idanha (casados em 1709), aparecem duas vezes na árvore: as filhas Ana e Isabel Pereira são ambas antepassadas do Miguel.</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Histórias nos registos</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Quatro enjeitados</span><span>Sebastiana Cardosa (1676), Antónia Francisca (1714), Teresa de Oliveira (1726) e António José, de Lordelo, foram crianças expostas. Nesses ramos a árvore pára.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Uma senhora de Braga</span><span>Dona Maria Leonarda casou em Pensalvos em 1823. Era filha natural de Dona Ana Rita Casimira de Barros, filha de um advogado de Braga.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Dois Manuéis</span><span>Rafael e Maria Moreira batizaram um Manuel em 1724 e outro em 1731. O primeiro terá morrido pequeno; o 6.º avô é o segundo, que casou aos 19 anos.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #6E3B1E">Casados aos 18</span><span>Em janeiro de 1864 o trisavô Manuel Moreira da Costa, serrador, casou em Anta com Luísa, de Guetim. Tinham ambos 18 anos, e ele precisou do consentimento do pai.</span></div>
+    </div>
+  </section><section style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #CDB894; padding-top: 18px">
+    <div style="display: flex; align-items: baseline; gap: 18px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Nomes de antigamente</h2>
+      <span style="font-size: 14px; color: #6B5A47">Nomes raros usados pelos antepassados diretos do Miguel.</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Apolónia</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Eufémia</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Teotónio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Felício</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Delfina</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Gracinda</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Brígida Preciosa</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Sebastiana</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Marinha</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Páscoa ×2</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Pascoal ×2</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Comba ×2</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Baltasar</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Pantaleão</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Gervásio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Perpétua</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Quitéria</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Inocência</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Tomásia</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Valentim</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Dionísio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #6E3B1E; color: #F2E8D2">Águeda</span>
+    </div>
+  </section></div></details><details class="poster"><summary><span class="st">As raízes da Família Rodrigues</span><span class="ss">do lado da Ana Isabel · mapa, apelidos, histórias e nomes antigos</span></summary>
+<div class="info"><div class="b-stats"><section style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); text-align: center">
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 62px; line-height: 1; color: #2E4A5C">468</div>
+      <div style="font-size: 16px; color: #6B5A47">antepassados identificados</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 62px; line-height: 1; color: #2E4A5C">14</div>
+      <div style="font-size: 16px; color: #6B5A47">gerações, até aos 12.º avós</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 62px; line-height: 1; color: #2E4A5C">c. 1600</div>
+      <div style="font-size: 16px; color: #6B5A47">nasce o antepassado mais antigo</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px; border-right: 1px solid #CDB894">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 62px; line-height: 1; color: #2E4A5C">29</div>
+      <div style="font-size: 16px; color: #6B5A47">freguesias de origem</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 4px 10px">
+      <div style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 62px; line-height: 1; color: #2E4A5C">1659</div>
+      <div style="font-size: 16px; color: #6B5A47">o casamento mais antigo nos registos</div>
+    </div>
+  </section></div><section style="display: grid; grid-template-columns: 432px 270px minmax(0, 1fr); column-gap: 36px; border-top: 1px solid #CDB894; padding-top: 12px">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 38px">Entre a Feira e o mar</h2>
+      <div class="mapbox" style="position: relative; width: 432px; height: 620px; border-radius: 4px; overflow: hidden; background: #DCE2DA; font-size: 14px">
+        <img src="mapa-ana.svg" alt="Mapa das freguesias de Espinho, Santa Maria da Feira, Vila Nova de Gaia, Ovar, Estarreja e Murtosa, coloridas pelo número de antepassados" style="position: absolute; left: 0; top: 0; width: 432px; height: 620px">
+        <div style="position: absolute; left: 236px; top: 6px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Vila Nova de Gaia</div>
+        <div style="position: absolute; left: 8px; top: 140px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Espinho</div>
+        <div style="position: absolute; left: 250px; top: 258px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Santa Maria da Feira</div>
+        <div style="position: absolute; left: 26px; top: 326px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Ovar</div>
+        <div style="position: absolute; left: 250px; top: 420px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 18px">Oliveira de Azeméis</div>
+        <div style="position: absolute; left: 212px; top: 548px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">Estarreja</div>
+        <div style="position: absolute; left: 10px; top: 598px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 18px">Murtosa</div>
+        <div style="position: absolute; left: 10px; top: 430px; font-style: italic; font-size: 15px; line-height: 1.1; color: #4E5F57">Oceano<br>Atlântico</div>
+
+        <div style="position: absolute; left: 138px; top: 131px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">1</div>
+        <div style="position: absolute; left: 118px; top: 157px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">2</div>
+        <div style="position: absolute; left: 171px; top: 412px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">3</div>
+        <div style="position: absolute; left: 177px; top: 132px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">4</div>
+        <div style="position: absolute; left: 123px; top: 210px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">5</div>
+        <div style="position: absolute; left: 180px; top: 95px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">6</div>
+        <div style="position: absolute; left: 120px; top: 95px; width: 22px; height: 22px; border-radius: 50%; background: #2B2118; color: #F2E8D2; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">7</div>
+        <div style="position: absolute; left: 155px; top: 57px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">8</div>
+        <div style="position: absolute; left: 192px; top: 461px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">9</div>
+        <div style="position: absolute; left: 230px; top: 112px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">10</div>
+        <div style="position: absolute; left: 196px; top: 178px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">11</div>
+        <div style="position: absolute; left: 208px; top: 34px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">12</div>
+        <div style="position: absolute; left: 115px; top: 275px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">13</div>
+        <div style="position: absolute; left: 385px; top: 169px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">14</div>
+        <div style="position: absolute; left: 159px; top: 164px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">15</div>
+        <div style="position: absolute; left: 89px; top: 518px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">16</div>
+        <div style="position: absolute; left: 225px; top: 173px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">17</div>
+        <div style="position: absolute; left: 89px; top: 575px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">18</div>
+        <div style="position: absolute; left: 167px; top: 187px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">19</div>
+        <div style="position: absolute; left: 106px; top: 52px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">20</div>
+        <div style="position: absolute; left: 283px; top: 219px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">21</div>
+        <div style="position: absolute; left: 126px; top: 476px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">22</div>
+        <div style="position: absolute; left: 318px; top: 487px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">23</div>
+        <div style="position: absolute; left: 270px; top: 351px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">24</div>
+        <div style="position: absolute; left: 124px; top: 364px; width: 22px; height: 22px; border-radius: 50%; background: #F2E8D2; color: #2B2118; display: flex; align-items: center; justify-content: center; font-size: 12px; box-shadow: 0 0 0 1px #2B2118">25</div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 54px">
+      <div style="display: flex; flex-direction: column; gap: 1px; font-size: 15.5px">
+        <span style="font-size: 16px; margin-bottom: 2px">Antepassados por freguesia</span>
+        <span>1 · Anta <i>140</i> e Guetim <i>18</i></span>
+        <span>2 · Silvalde — <i>54</i></span>
+        <span>3 · Válega — <i>48</i></span>
+        <span>4 · Nogueira da Regedoura — <i>38</i></span>
+        <span>5 · Esmoriz — <i>24</i></span>
+        <span>6 · Grijó — <i>17</i></span>
+        <span>7 · S. Félix da Marinha — <i>16</i></span>
+        <span>8 · Perosinho <i>11</i> e Serzedo <i>2</i></span>
+        <span>9 · Avanca — <i>13</i></span>
+        <span>10 · Argoncilhe — <i>12</i></span>
+        <span>11 · Lamas — <i>10</i></span>
+        <span>12 · Seixezelo <i>6</i> e Pedroso <i>4</i></span>
+        <span>13 · Maceda — <i>8</i></span>
+        <span>14 · Lobão — <i>7</i></span>
+        <span>15 · S. Paio de Oleiros — <i>7</i></span>
+        <span>16 · Bunheiro — <i>5</i></span>
+        <span>17 · Lourosa — <i>4</i></span>
+        <span>18 · Murtosa — <i>2</i></span>
+        <span>19 · Paços de Brandão — <i>2</i></span>
+        <span>20 · Arcozelo — <i>2</i></span>
+        <span>21 · Pigeiros — <i>1</i></span>
+        <span>22 · Pardilhó — <i>1</i></span>
+        <span>23 · Pinheiro da Bemposta — <i>1</i></span>
+        <span>24 · Cucujães — <i>1</i></span>
+        <span>25 · Ovar — <i>1</i></span>
+      </div>
+      <div style="font-size: 14px; color: #6B5A47; line-height: 1.3">Conta-se a primeira terra de cada pessoa. Fora do mapa: S. Paio da Portela, Penafiel (2) e o Sabará, no Brasil.</div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 38px">Os apelidos mais frequentes</h2>
+      <div style="font-size: 14px; color: #6B5A47">Quantas das 469 pessoas da árvore (a Ana e 468 antepassados) usaram cada apelido. As grafias antigas contam juntas: Souza e Sousa, Alvares e Alves, Roiz e Rodrigues.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px; font-size: 16px">
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Rodrigues</span><span style="height: 18px; width: 100%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">53</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Silva</span><span style="height: 18px; width: 96%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">51</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Alves</span><span style="height: 18px; width: 72%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">38</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Pereira</span><span style="height: 18px; width: 68%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">36</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Oliveira</span><span style="height: 18px; width: 51%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">27</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Domingues</span><span style="height: 18px; width: 34%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">18</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Sá</span><span style="height: 18px; width: 28%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">15</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Ferreira</span><span style="height: 18px; width: 26%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">14</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Valente</span><span style="height: 18px; width: 26%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">14</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Rocha</span><span style="height: 18px; width: 25%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">13</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>André</span><span style="height: 18px; width: 23%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">12</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span>Fernandes</span><span style="height: 18px; width: 23%; background: #2E4A5C; border-radius: 2px"></span><span style="text-align: right">12</span></div>
+        <div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 30px; align-items: center; column-gap: 12px"><span style="color: #8A5A16">Sabença</span><span style="height: 18px; width: 17%; background: #A86F1F; border-radius: 2px"></span><span style="text-align: right">9</span></div>
+      </div>
+      <div style="font-size: 14px; color: #6B5A47; margin-top: 6px; line-height: 1.3">O «Sabença» começa por volta de 1750 com Manoel Rodrigues Sabença, filho natural do emigrante que morreu no Sabará. O nome pode ter nascido daí, mas é só uma hipótese.</div>
+    </div>
+  </section><section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 44px; border-top: 1px solid #CDB894; padding-top: 12px; font-size: 15px; line-height: 1.28">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Emigrantes e ofícios</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">Um herdeiro no ouro de Minas</span><span>Manoel Rodrigues de Sá, da Aldeia de Silvalde, morreu no Sabará, em Minas Gerais. Em 1805, depois de um processo em Lisboa, os netos ganharam a herança.</span></div>
+      
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">Vinte e quatro filhos</span><span>A trisavó Maria, mãe do bisavô Manuel Pereira Rodrigues, teve 24 filhos, conta a família.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">O pedreiro e a tecedeira</span><span>Em 1904 casaram em Anta Fernando da Silva Valente, pedreiro, e Joana Rodrigues Sabença, tecedeira. O pai dela era serrador.</span></div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Ramos que se cruzam</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">Os avós eram primos direitos</span><span>Manuel Fernando e Miquelina eram netos do mesmo casal, Fernando da Silva Valente e Joana Rodrigues Sabença. A Ana descende deles por dois lados.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">Sete vezes antepassados</span><span>Domingos Rodrigues de Sá e Joanna Coelha, da Aldeia de Silvalde, aparecem sete vezes na árvore. Dois bisnetos deles casaram em 1777, com dispensa por serem parentes.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">879 lugares, 468 pessoas</span><span>Em catorze gerações, os 879 lugares de antepassados já encontrados são ocupados por só 468 pessoas: 293 aparecem por mais de um caminho. Gonçalo Rodrigues, de Esmojães († 1713), aparece seis vezes.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">A herança dos tios</span><span>Em 1750 e 1753 dois tios da Aldeia de Silvalde deixaram os bens «a seus sobrinhos José de Sá e sua mulher Maria Domingues, do lugar da Fonte».</span></div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Histórias nos registos</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">O livro que ardeu</span><span>Um «casual incêndio» destruiu os livros de Anta. Batismos e casamentos foram copiados de novo em 1774; os óbitos, reescritos de memória em 1784.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">O casamento mais antigo</span><span>Em junho de 1659 casaram em Anta Domingos Dias, vindo de Silvalde, e Francisca Pedroza, do Bombe. O pai dela, Antonio Pedroza, é o antepassado mais antigo da árvore.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">«Oleira» era «solteira»</span><span>Uma antepassada parecia chamar-se Tereza Oleira. Relido o assento de 1778, diz «Tereza Roiz, solteyra».</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 21px; color: #2E4A5C">Anna Maria ou Maria Pereira?</span><span>A trisavó foi batizada Anna Maria Ferreira da Silva, em 1881, mas a família conhecia-a por Maria Pereira.</span></div>
+    </div>
+  </section><section style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #CDB894; padding-top: 14px">
+    <div style="display: flex; align-items: baseline; gap: 18px">
+      <h2 style="margin: 0; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 34px">Nomes de antigamente</h2>
+      <span style="font-size: 14px; color: #6B5A47">Nomes raros dos antepassados diretos da Ana, escritos como nos assentos.</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'UnifrakturMaguntia', 'IM Fell English', serif; font-size: 20px">
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Miquelina</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Ambrozio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Cosme</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Felicio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Clemente</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Anastazia</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Brizida</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Apollonia</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Agueda</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Quiteria</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Bibiano</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Cypriana</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Teatonio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Pantaleaõ</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Dionizio</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Bertolameu</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Pascoal</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Agostinha</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Caetana</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Angelica</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Nicolao</span>
+      <span style="padding: 2px 14px; border-radius: 20px; background: #2E4A5C; color: #F2E8D2">Jacintha</span>
+    </div>
+  </section></div></details>
+</section>
+<footer>As árvores continuam a crescer à medida que a investigação avança. Fontes: registos paroquiais (Digitarq) e memória da família.<br>Para a família, com amor</footer>
+</main>
+<script>
+function fit(){document.querySelectorAll('.mapbox').forEach(b=>{b.style.zoom=1;const w=b.offsetWidth,a=b.parentElement.clientWidth;if(w&&a)b.style.zoom=Math.min(1,a/w)})}
+addEventListener('resize',fit);document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',fit));addEventListener('load',fit);
+</script>
+</body>
+</html>
